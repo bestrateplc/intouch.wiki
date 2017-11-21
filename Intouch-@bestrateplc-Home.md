@@ -5,5 +5,5 @@
      [Intouch Components Overview]
 (https://wordpress.com/page/sizasimatic.wordpress.com/17)
  
-[Intouch IO Server Overview]
+     [Intouch IO Server Overview]
 (https://sizasimatic.wordpress.com/s7-io-server/)
